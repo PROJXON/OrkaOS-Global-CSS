@@ -1,0 +1,20 @@
+.sb-group{display:flex;flex-direction:column;gap:var(--space-2);}
+.sb-sec{display:flex;align-items:center;gap:var(--space-2);min-height:36px;cursor:grab;}
+.sb-group .sb-sec .ok-kicker{margin:0;font-size:var(--fs-xs);color:var(--text-primary);}
+.sb-list{display:flex;flex-direction:column;gap:var(--space-2);margin-left:13px;padding-left:var(--space-5);border-left:2px solid var(--border-subtle);}
+.sb-row{display:grid;grid-template-columns:28px 20px minmax(0,1fr) auto;align-items:center;gap:var(--space-3);min-height:48px;padding:var(--space-2) var(--space-3) var(--space-2) var(--space-2);border:1px solid var(--border-subtle);border-radius:var(--radius-md);background:var(--bg-surface);cursor:grab;transition:box-shadow .15s,opacity .15s,background .15s;}
+.sb-row:hover{box-shadow:var(--shadow-sm);}
+.sb-row,.sb-sec{user-select:none;-webkit-user-select:none;}
+.sb-row.off>.ok-ell,.sb-row.off>svg{color:var(--text-tertiary);}
+.sb-grip{display:grid;place-items:center;width:28px;height:32px;padding:0;border:0;border-radius:var(--radius-sm);background:none;color:var(--text-tertiary);cursor:grab;touch-action:none;}
+.sb-grip:hover,.sb-grip:focus-visible{color:var(--text-primary);background:var(--bg-subtle);}
+.sb-lock{font-size:var(--fs-sm);color:var(--text-secondary);}
+.sb-dirty{font-size:var(--fs-sm);font-weight:600;color:var(--brand-on-subtle);}
+.making-room{transition:transform .26s cubic-bezier(.2,.8,.2,1);}
+.lifted{position:relative;z-index:5;scale:1.02;will-change:transform;transition:scale .18s ease,box-shadow .18s ease;}
+.sb-row.lifted{box-shadow:var(--shadow-lg);}
+.sb-group.lifted{border-radius:var(--radius-md);background:var(--bg-surface-raised);box-shadow:0 0 0 8px var(--bg-surface-raised),var(--shadow-xl);}
+.lifted.settling{scale:1;transition:transform .24s cubic-bezier(.2,.8,.2,1),scale .24s ease,box-shadow .24s ease;}
+.sb-sorting,.sb-sorting *{cursor:grabbing !important;}
+@media (max-width:560px){.sb-list{padding-left:var(--space-3);}}
+@media (prefers-reduced-motion:reduce){.making-room,.lifted,.lifted.settling{transition:none;scale:1;}}

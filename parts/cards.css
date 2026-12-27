@@ -1,0 +1,33 @@
+.ok-wrapx:has(>.ok-cards),[data-roles-table]{container:okcards / inline-size;}
+.ok-wrapx:has(>.ok-cards:not(.is-text) th:nth-child(5)){container-name:okcards-wide;}
+.ok-wrapx>.ok-table.ok-cards td{min-width:96px;}
+@container okcards (max-width:480px){
+  .ok-table.ok-cards,.ok-table.ok-cards tbody:not([hidden]){display:block;}
+  .ok-table.ok-cards thead{display:block;padding-bottom:var(--space-2);border-bottom:1px solid var(--border-default);}
+  .ok-table.ok-cards thead tr{display:flex;flex-wrap:wrap;gap:4px 14px;}
+  .ok-table.ok-cards th{display:none;padding:4px 0;border:0;}
+  .ok-table.ok-cards th[aria-sort]{display:block;}
+  .ok-table.ok-cards thead:not(:has(th[aria-sort])){display:none;}
+  .ok-table.ok-cards tbody tr:not([hidden]){display:grid;grid-template-columns:repeat(auto-fill,minmax(min(108px,100%),1fr));gap:10px 12px;padding:14px 0;border-bottom:1px solid var(--border-default);}
+  .ok-table.ok-cards tbody tr:last-child{border-bottom:0;}
+  .ok-table.ok-cards td{display:block;min-width:0;max-width:none;padding:0;border:0;overflow:visible;text-align:left;white-space:normal;overflow-wrap:anywhere;}
+  .ok-table.ok-cards tbody tr:hover td{background:none;}
+  .ok-table.ok-cards td::before{content:attr(data-label);display:block;margin-bottom:2px;font-size:var(--fs-xs);font-weight:var(--fw-semibold);color:var(--text-secondary);}
+  .ok-table.ok-cards td[data-label=""]::before{display:none;}
+  .ok-table.ok-cards td:is(:first-child,[data-label=""],[data-label="Action"],[data-label="Actions"]),.ok-table.ok-cards.is-text td{grid-column:1/-1;}
+}
+@container okcards-wide (max-width:900px){
+  .ok-table.ok-cards,.ok-table.ok-cards tbody:not([hidden]){display:block;}
+  .ok-table.ok-cards thead{display:block;padding-bottom:var(--space-2);border-bottom:1px solid var(--border-default);}
+  .ok-table.ok-cards thead tr{display:flex;flex-wrap:wrap;gap:4px 14px;}
+  .ok-table.ok-cards th{display:none;padding:4px 0;border:0;}
+  .ok-table.ok-cards th[aria-sort]{display:block;}
+  .ok-table.ok-cards thead:not(:has(th[aria-sort])){display:none;}
+  .ok-table.ok-cards tbody tr:not([hidden]){display:grid;grid-template-columns:repeat(auto-fill,minmax(min(108px,100%),1fr));gap:10px 12px;padding:14px 0;border-bottom:1px solid var(--border-default);}
+  .ok-table.ok-cards tbody tr:last-child{border-bottom:0;}
+  .ok-table.ok-cards td{display:block;min-width:0;max-width:none;padding:0;border:0;overflow:visible;text-align:left;white-space:normal;overflow-wrap:anywhere;}
+  .ok-table.ok-cards tbody tr:hover td{background:none;}
+  .ok-table.ok-cards td::before{content:attr(data-label);display:block;margin-bottom:2px;font-size:var(--fs-xs);font-weight:var(--fw-semibold);color:var(--text-secondary);}
+  .ok-table.ok-cards td[data-label=""]::before{display:none;}
+  .ok-table.ok-cards td:is(:first-child,[data-label=""],[data-label="Action"],[data-label="Actions"]),.ok-table.ok-cards.is-text td{grid-column:1/-1;}
+}

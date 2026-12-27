@@ -1,0 +1,9 @@
+.ok-field>label,.ok-label{font-size:var(--fs-sm);color:var(--text-primary);}
+.ok-field:not(.is-error,.is-ok)>.ok-hint{color:var(--text-secondary);}
+.ok-card>.ok-head .ok-h3{font-size:var(--fs-lg);}
+.ok-menu button,.ok-menu a{min-height:36px;}
+.ok-modal>header>.iconbtn{display:none;}
+[data-mode="hybrid"] .on-canvas,[data-mode="hybrid"] .on-canvas :is(.ok-title,.ok-kicker){color:var(--orka-neutral-0);}
+@media (max-width:760px){
+  @supports (-webkit-touch-callout:none){.ok-input,.ok-textarea,.globalsearch input{font-size:16px !important;}}
+}
