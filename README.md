@@ -13,6 +13,6 @@ Pushing to `main` uploads `global.css` to R2 over the old one, so `ORKA_CSS_URL`
 ## Setup
 
 1. Cloudflare: create the bucket and connect a custom domain to it.
-2. Cloudflare: create an R2 API token with Object Read & Write for that bucket only.
-3. GitHub, Settings > Secrets and variables > Actions: secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`, variable `R2_BUCKET` (the bucket's name).
+2. Cloudflare: create an R2 API token with Object Read & Write for that bucket only. Copy its Access Key ID and Secret Access Key (shown once).
+3. GitHub, Settings > Secrets and variables > Actions: repository secrets `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` and `CLOUDFLARE_ACCOUNT_ID`, variable `R2_BUCKET` (the bucket's name).
 4. Every app: `ORKA_CSS_URL=https://<the custom domain>`.
